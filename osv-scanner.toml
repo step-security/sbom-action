@@ -5,3 +5,7 @@ reason = "glob only used by dev tooling (eol-converter-cli) and transitively by 
 [[IgnoredVulns]]
 id = "GHSA-g3hv-75wg-m249"
 reason = "minimatch is used by dev tooling (eslint, typescript-eslint) and by archiver-utils via @actions/artifact, which never passes attacker-controlled patterns to it; the action only uploads a single fixed file"
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "minimatch.escape() mismatch only matters when escape() output is used to match attacker-controlled input; @actions/artifact uses minimatch via archiver-utils on fixed internal file paths, not user-supplied patterns"
