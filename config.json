@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "anchore/sbom-action",
+    "synced_tag": "v0.24.4",
+    "synced_commit": "dfcb83b97731532d72be422cbc51ee64adb6fd56",
+    "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.20.0",
+    "node_version": "24",
+    "script": "all"
+  }
+}
